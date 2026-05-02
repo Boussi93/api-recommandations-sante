@@ -1,0 +1,63 @@
+<section id="recommandations" class="section">
+  <div class="container">
+    <h2>Recommandations de santé</h2>
+    <p>
+      Sélectionnez une catégorie, une sous-catégorie et un public, puis lancez
+      la recherche pour afficher les recommandations issues du PNNS.
+    </p>
+
+    <!-- Formulaire de filtres -->
+    <form id="reco-form">
+      <p>
+        <label for="categorie">Catégorie :</label><br>
+        <select id="categorie" name="categorie">
+          <option value="">-- Toutes les catégories --</option>
+          <option value="Alimentation">Alimentation</option>
+          <option value="Activité physique">Activité physique</option>
+          <option value="Nutri-Score">Nutri-Score</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="sousCategorie">Sous-catégorie :</label><br>
+        <select id="sousCategorie" name="sousCategorie">
+          <option value="">-- Toutes les sous-catégories --</option>
+          <option value="Fruits et légumes">Fruits et légumes</option>
+          <option value="Les légumes secs">Les légumes secs</option>
+          <option value="Les fruits à coques non salés">Fruits à coques non salés</option>
+          <option value="Les poissons gras et maigres">Poissons gras et maigres</option>
+          <option value="Les matières grasses">Matières grasses</option>
+          <option value="Les produits laitiers">Produits laitiers</option>
+          <option value="Les aliments de saison">Aliments de saison</option>
+          <option value="La charcuterie">Charcuterie</option>
+          <option value="Le sel">Sel</option>
+          <option value="Boissons sucrées">Boissons sucrées</option>
+          <option value="Alcool">Alcool</option>
+          <option value="Viande">Viande</option>
+          <option value="Bouger">Bouger</option>
+          <option value="Sédentarité">Sédentarité</option>
+          <option value="D et E">Nutri-Score D et E</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="public">Public :</label><br>
+        <select id="public" name="public">
+          <option value="">-- Tous les publics --</option>
+          <option value="Adultes">Adultes</option>
+          <option value="Enfants">Enfants</option>
+          <option value="Tous">Tous</option>
+        </select>
+      </p>
+
+      <p>
+        <button type="submit">Rechercher</button>
+      </p>
+    </form>
+
+    <!-- Zone d'affichage des résultats -->
+    <div id="reco-resultats">
+      <p>Aucune recommandation affichée pour le moment.</p>
+    </div>
+  </div>
+</section>
